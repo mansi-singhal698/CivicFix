@@ -1,0 +1,6 @@
+{
+  "name": "CivicFix",
+  "description": "Crowdsourced civic issue reporting and resolution platform for citizens and municipal authorities.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
